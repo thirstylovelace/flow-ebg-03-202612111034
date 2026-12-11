@@ -2,3 +2,4 @@
 
 Throwaway test repo for ebg-03 (escape hatch / break glass validation). Archived; safe to delete.
 A: escape hatch
+A: second commit (synchronize)
